@@ -124,7 +124,7 @@ document.addEventListener('DOMContentLoaded', function() {
             image: "assets/images/heart-image.png",
             tech: ["Python", "Scikit-learn", "Pandas", "Streamlit"],
             category: "ml",
-            github: "https://github.com/mohdfaiz786-eng",
+            github: "https://github.com/mohdfaiz786-eng/Heart-Disease-Predictor",
             live: "https://heart-disease-predictor.streamlit.app/"
         },
         {
