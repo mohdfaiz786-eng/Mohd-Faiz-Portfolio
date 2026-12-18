@@ -125,7 +125,7 @@ document.addEventListener('DOMContentLoaded', function() {
             tech: ["Python", "Scikit-learn", "Pandas", "Streamlit"],
             category: "ml",
             github: "https://github.com/mohdfaiz786-eng/Heart-Disease-Prediction-System",
-            live: "https://heart-disease-predictor.streamlit.app/"
+            live: "https://heart-disease-prediction-system-get4gtsmsdhgrvaud6fcpm.streamlit.app/"
         },
         {
             title: "Sentiment & Sales Insights Analytics",
