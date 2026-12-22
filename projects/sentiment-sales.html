@@ -1,10 +1,384 @@
-<title>Sentiment and Sales Insights Dashboard | Mohd Faiz</title>
 
-<meta name="description" content="Sentiment and Sales Insights is an NLP-based data analytics dashboard developed by Mohd Faiz using Python, Streamlit, Pandas and Machine Learning for customer sentiment analysis and sales visualization.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<meta name="author" content="Mohd Faiz">
-<meta name="robots" content="index, follow">
+    <!-- SEO -->
+    <title>Sentiment & Sales Insights - Customer Sentiment Analysis Using NLP | Mohd Faiz</title>
 
-<link rel="canonical" href="https://mohd-faiz-portfolio.vercel.app/projects/sentiment-sales.html">
+    <meta name="description" content="Sentiment and Sales Insights is an NLP-based customer sentiment analysis and sales analytics dashboard developed by Mohd Faiz using Python, Streamlit, Pandas and Machine Learning.">
 
-<link rel="icon" type="image/png" href="/assets/images/favicon.png">
+    <meta name="author" content="Mohd Faiz">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#6366f1">
+
+    <link rel="canonical" href="https://mohd-faiz-portfolio.vercel.app/projects/sentiment-sales.html">
+
+    <link rel="icon" type="image/png" sizes="512x512" href="/assets/images/favicon.png">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Sentiment & Sales Insights | Mohd Faiz">
+    <meta property="og:description" content="Customer Sentiment Analysis and Sales Analytics Dashboard using Python, NLP and Machine Learning.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Mohd Faiz Portfolio">
+    <meta property="og:url" content="https://mohd-faiz-portfolio.vercel.app/projects/sentiment-sales.html">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Sentiment & Sales Insights",
+        "description": "An NLP-based customer sentiment analysis and sales analytics dashboard developed using Python and Streamlit.",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web",
+        "url": "https://mohd-faiz-portfolio.vercel.app/projects/sentiment-sales.html",
+        "author": {
+            "@type": "Person",
+            "name": "Mohd Faiz",
+            "url": "https://mohd-faiz-portfolio.vercel.app/"
+        }
+    }
+    </script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: #e2e8f0;
+            line-height: 1.8;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 30px 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 65px 15px;
+        }
+
+        h1 {
+            font-size: clamp(32px, 6vw, 52px);
+            color: #818cf8;
+        }
+
+        h2 {
+            color: #a5b4fc;
+            margin-bottom: 15px;
+        }
+
+        .subtitle {
+            color: #94a3b8;
+            font-size: 20px;
+        }
+
+        section {
+            background: #1e293b;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 14px;
+        }
+
+        section p + p {
+            margin-top: 12px;
+        }
+
+        ul {
+            padding-left: 22px;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skills span {
+            background: #312e81;
+            padding: 7px 15px;
+            border-radius: 20px;
+        }
+
+        .buttons {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #6366f1;
+            color: white;
+            padding: 12px 24px;
+            text-decoration: none;
+            border-radius: 8px;
+        }
+
+        .btn:hover {
+            background: #4f46e5;
+        }
+
+        .back {
+            color: #a5b4fc;
+            text-decoration: none;
+        }
+
+        footer {
+            text-align: center;
+            color: #94a3b8;
+            padding: 25px;
+        }
+
+        footer a {
+            color: #a5b4fc;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                padding: 40px 10px;
+            }
+
+            section {
+                padding: 20px;
+            }
+
+            .subtitle {
+                font-size: 17px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<main class="container">
+
+    <a class="back" href="/">← Back to Portfolio</a>
+
+    <header>
+        <h1>Sentiment &amp; Sales Insights</h1>
+
+        <p class="subtitle">
+            Customer Sentiment Analysis and Sales Analytics Using NLP
+        </p>
+
+        <p>Developed by Mohd Faiz</p>
+
+        <div class="buttons">
+
+            <!-- Replace with your actual live project URL -->
+            <a class="btn"
+               href="YOUR_SENTIMENT_LIVE_URL"
+               target="_blank"
+               rel="noopener noreferrer">
+                Live Demo
+            </a>
+
+            <!-- Replace with your actual GitHub repository URL -->
+            <a class="btn"
+               href="YOUR_SENTIMENT_GITHUB_URL"
+               target="_blank"
+               rel="noopener noreferrer">
+                GitHub Source Code
+            </a>
+
+        </div>
+    </header>
+
+    <section>
+        <h2>Project Overview</h2>
+
+        <p>
+            Sentiment &amp; Sales Insights is a Natural Language
+            Processing (NLP) and data analytics project developed
+            by Mohd Faiz to analyze customer feedback, call
+            conversations and sales-related data.
+        </p>
+
+        <p>
+            The application combines sentiment analysis, audio
+            transcription, data preprocessing and interactive
+            visualization to identify customer opinions,
+            sentiment patterns and business trends.
+        </p>
+
+        <p>
+            The project demonstrates the practical implementation
+            of Python, Machine Learning, Natural Language Processing,
+            Exploratory Data Analysis and business intelligence
+            through an interactive Streamlit dashboard.
+        </p>
+    </section>
+
+    <section>
+        <h2>Key Features</h2>
+
+        <ul>
+            <li>Customer feedback and sentiment analysis</li>
+            <li>Positive, negative and neutral sentiment classification</li>
+            <li>Audio transcription and text processing</li>
+            <li>CSV dataset upload and preprocessing</li>
+            <li>Customer conversation analysis</li>
+            <li>Sales and customer sentiment visualization</li>
+            <li>Monthly sentiment trend analysis</li>
+            <li>Negative feedback and keyword identification</li>
+            <li>Interactive Streamlit analytics dashboard</li>
+            <li>Processed dataset download in CSV format</li>
+            <li>Responsive and user-friendly interface</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Natural Language Processing</h2>
+
+        <p>
+            Natural Language Processing is used to transform
+            unstructured customer feedback into meaningful
+            information for sentiment analysis.
+        </p>
+
+        <ul>
+            <li>Text cleaning and preprocessing</li>
+            <li>Text representation and feature extraction</li>
+            <li>Sentiment classification</li>
+            <li>Customer feedback categorization</li>
+            <li>Keyword and sentiment pattern analysis</li>
+            <li>Speech-to-text processing</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Technologies Used</h2>
+
+        <div class="skills">
+            <span>Python</span>
+            <span>Natural Language Processing</span>
+            <span>Machine Learning</span>
+            <span>Streamlit</span>
+            <span>Pandas</span>
+            <span>NumPy</span>
+            <span>Scikit-learn</span>
+            <span>Speech Recognition</span>
+            <span>Data Visualization</span>
+            <span>Data Analytics</span>
+            <span>Exploratory Data Analysis</span>
+        </div>
+    </section>
+
+    <section>
+        <h2>Project Methodology</h2>
+
+        <ul>
+            <li>Collect customer feedback, audio and CSV data</li>
+            <li>Convert audio conversations into text</li>
+            <li>Clean and preprocess the collected data</li>
+            <li>Perform natural language processing</li>
+            <li>Classify customer sentiments</li>
+            <li>Combine sentiment and sales-related datasets</li>
+            <li>Analyze customer behavior and monthly trends</li>
+            <li>Visualize insights using an interactive dashboard</li>
+            <li>Export processed data for further analysis</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Sales and Business Analytics</h2>
+
+        <p>
+            The dashboard helps users explore customer feedback
+            alongside sales-related information to identify
+            satisfaction patterns, common complaints and
+            opportunities for business improvement.
+        </p>
+
+        <ul>
+            <li>Customer sentiment distribution</li>
+            <li>Monthly sentiment trends</li>
+            <li>Customer feedback patterns</li>
+            <li>Negative sentiment and common keywords</li>
+            <li>Data-driven business insights</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Project Applications</h2>
+
+        <ul>
+            <li>Customer feedback analysis</li>
+            <li>Customer support conversation analysis</li>
+            <li>Sales and marketing analytics</li>
+            <li>Customer satisfaction monitoring</li>
+            <li>Business intelligence and decision support</li>
+            <li>Customer experience improvement</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Project Outcome</h2>
+
+        <p>
+            Sentiment &amp; Sales Insights transforms unstructured
+            customer feedback and structured sales-related data
+            into understandable visual insights.
+        </p>
+
+        <p>
+            The application demonstrates how Natural Language
+            Processing and Data Analytics can support customer
+            experience analysis and informed business decisions.
+        </p>
+    </section>
+
+    <section>
+        <h2>About the Developer</h2>
+
+        <p>
+            Mohd Faiz is a B.Tech Computer Science Engineering
+            graduate specializing in Data Science, with hands-on
+            experience in Python, SQL, Machine Learning,
+            Natural Language Processing and Data Analytics.
+        </p>
+
+        <p>
+            His projects focus on solving real-world problems
+            through predictive analytics, interactive dashboards
+            and data-driven applications.
+        </p>
+
+        <a class="back" href="/">Explore My Portfolio →</a>
+    </section>
+
+    <section>
+        <h2>Disclaimer</h2>
+
+        <p>
+            This project is intended for educational, research
+            and demonstration purposes. Sentiment predictions
+            may not always accurately reflect customer intentions.
+            Sensitive customer information should be handled
+            responsibly and with appropriate privacy safeguards.
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    <p>Sentiment &amp; Sales Insights | Developed by Mohd Faiz</p>
+    <a href="/">Personal Portfolio</a>
+</footer>
+
+</body>
+</html>
