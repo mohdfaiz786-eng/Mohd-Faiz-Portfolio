@@ -133,7 +133,7 @@ document.addEventListener('DOMContentLoaded', function() {
             image: "assets/images/Sentiment-image.png",
             tech: ["Python", "TF-IDF", "Transformers", "Plotly"],
             category: "ai",
-            github: "https://github.com/mohdfaiz786-eng",
+            github: "https://github.com/mohdfaiz786-eng/Company-Analysis",
             live: "https://company-analysis.streamlit.app/"
         },
         {
