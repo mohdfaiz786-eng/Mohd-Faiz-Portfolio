@@ -156,7 +156,7 @@ document.addEventListener('DOMContentLoaded', function() {
         },
         {
             title: "FoodRoute",
-            description: " A high-concurrency food delivery backend designed for 50,000+ daily orders. Built with FastAPI, async SQLAlchemy, PostgreSQL (Neon), and Redis GEO + ARQ. Features JWT RBAC, idempotent order creation, strict state machine, atomic rider assignment with row-level locking (zero double assignment), SSE live tracking with ETA, HMAC-SHA256 payment webhook with replay protection, and LLM-grounded AI support. 14/14 integration tests passing.",
+            description: " A scalable food delivery backend built with FastAPI, PostgreSQL, and Redis. Features JWT auth, order state machine, atomic rider dispatch (no double assignment), live SSE tracking, secure payment webhooks, and AI support. 14/14 tests passing.",
             image: "assets/images/tomoto%20live%20pic.png",
             tech: ["Python", "FastAPI", "PostgreSQL", "Redis", "SQLAlchemy", "ARQ", "JWT", "SSE", "Docker "],
             category: "web",
