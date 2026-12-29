@@ -153,6 +153,15 @@ document.addEventListener('DOMContentLoaded', function() {
             category: "web",
             github: "https://github.com/mohdfaiz786-eng/Team-Task-Manager",
             live: "https://team-task-manager-production-fe6b.up.railway.app/#"
+        },
+        {
+            title: "FoodRoute",
+            description: " A high-concurrency food delivery backend designed for 50,000+ daily orders. Built with FastAPI, async SQLAlchemy, PostgreSQL (Neon), and Redis GEO + ARQ. Features JWT RBAC, idempotent order creation, strict state machine, atomic rider assignment with row-level locking (zero double assignment), SSE live tracking with ETA, HMAC-SHA256 payment webhook with replay protection, and LLM-grounded AI support. 14/14 integration tests passing.",
+            image: "assets/images/team-task-pic.png",
+            tech: ["Python", "FastAPI", "PostgreSQL", "Redis", "SQLAlchemy", "ARQ", "JWT", "SSE", "Docker "],
+            category: "web",
+            github: "https://github.com/mohdfaiz786-eng/tomato-live",
+            live: "https://tomato-live-ueg8.onrender.com/ui/"
         }
     ];
     
