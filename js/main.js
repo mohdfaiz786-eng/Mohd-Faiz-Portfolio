@@ -157,7 +157,7 @@ document.addEventListener('DOMContentLoaded', function() {
         {
             title: "Food Route Live",
             description: " A scalable food delivery backend built with FastAPI, PostgreSQL, and Redis. Features JWT auth, order state machine, atomic rider dispatch (no double assignment), live SSE tracking, secure payment webhooks, and AI support. 14/14 tests passing.",
-            image: "assets/images/tomoto%20live%20pic.png",
+            image: "assets/images/tomoto%20pic.png",
             tech: ["Python", "FastAPI", "PostgreSQL", "Redis", "SQLAlchemy", "ARQ", "JWT", "SSE", "Docker "],
             category: "web",
             github: "https://github.com/mohdfaiz786-eng/tomato-live",
